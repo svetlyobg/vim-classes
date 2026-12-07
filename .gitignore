@@ -1,0 +1,11 @@
+# Vim swap, backup, and undo files
+*.swp
+*.swo
+*.swn
+*~
+.*.un~
+
+# OS metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
